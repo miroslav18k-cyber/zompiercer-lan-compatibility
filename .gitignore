@@ -1,0 +1,19 @@
+# Keep only the release plugin in dist.
+dist/*
+!dist/LanCompatibility.dll
+*.log
+*.cfg
+*.csv
+*.env
+.env.*
+*.user
+*.pdb
+*.zip
+bin/
+obj/
+.vs/
+BepInEx/
+Zompiercer_Data/
+Saves/
+SavesStaging/
+LAN-sessions/

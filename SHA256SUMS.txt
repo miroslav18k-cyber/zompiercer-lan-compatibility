@@ -1,0 +1,1 @@
+9634a35978db50dc977aa2e357e56391b7fb868e2614f099e8722dab6754b808  dist/LanCompatibility.dll
